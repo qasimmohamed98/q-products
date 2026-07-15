@@ -1,0 +1,136 @@
+/* =========================================================================
+   Design tokens — the single source of truth for every visual value used
+   across the site. Components consume these variables only; nothing in
+   base.css/animations.css should hard-code a color, spacing, radius,
+   shadow, font-size or duration. Change the look of the whole product by
+   editing values here.
+
+   Identity: a Ubiquiti-inspired language — white/near-white surfaces,
+   near-black ink, a single confident blue accent, tight geometric type,
+   small consistent radii, and hairline dividers instead of heavy shadows.
+   Product imagery (not colored icon badges) carries the visual interest.
+   ========================================================================= */
+:root {
+  /* ---- Typography ---- */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Tahoma', system-ui, sans-serif;
+  --font-display: var(--font-sans);
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.9375rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 1.875rem;
+  --text-3xl: 2.5rem;
+  --text-4xl: 3.25rem;
+  --text-5xl: 4rem;
+
+  --leading-tight: 1.15;
+  --leading-snug: 1.35;
+  --leading-normal: 1.6;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-black: 800;
+
+  --tracking-tight: -0.02em;
+  --tracking-snug: -0.01em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.04em;
+
+  /* ---- Spacing scale (4px base) ---- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-32: 128px;
+
+  /* ---- Radius scale — small and consistent, no pill/soft shapes ---- */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 10px;
+  --radius-2xl: 12px;
+  --radius-full: 4px;
+
+  /* ---- Layout ---- */
+  --container-max: 1320px;
+  --container-pad: 32px;
+  --header-h: 68px;
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 140ms;
+  --dur-base: 220ms;
+  --dur-slow: 380ms;
+
+  /* ---- Status dot colors — decorative markers ---- */
+  --dot-active: #16a34a;
+  --dot-beta: #d97706;
+  --dot-coming-soon: #6b7280;
+  --dot-archived: #9ca3af;
+
+  /* ---- Semantic status colors (opaque pairs, tuned for a white field) ---- */
+  --success-bg: #eafaf0;
+  --success-text: #15803d;
+  --warning-bg: #fef6e7;
+  --warning-text: #b45309;
+  --info-bg: #eaf1fd;
+  --info-text: #0559d6;
+  --error-bg: #fdecec;
+  --error-text: #b91c1c;
+  --neutral-bg: #f4f5f6;
+  --neutral-text: #5c6570;
+
+  /* -----------------------------------------------------------------------
+     One fixed palette — no light/dark toggle. Ubiquiti-style light field:
+     white surfaces, near-black ink, a single confident blue accent used
+     sparingly for links, focus, and the primary action.
+     ----------------------------------------------------------------------- */
+  --bg: #ffffff;
+  --bg-subtle: #f4f5f6;
+  --bg-elevated: #ffffff;
+  --surface: #f7f8f9;
+  --surface-hover: #eef0f2;
+  --surface-sunken: #f4f5f6;
+
+  --text: #14171a;
+  --text-muted: #5c6570;
+  --text-faint: #8a929c;
+
+  --border: #e3e6e9;
+  --border-strong: #c9ced4;
+  --accent-text: #0559d6;
+
+  --card-bg: #ffffff;
+  --card-border: #e3e6e9;
+  --card-shadow: 0 1px 2px rgba(20, 23, 26, 0.04);
+  --card-shadow-hover: 0 8px 20px -8px rgba(20, 23, 26, 0.14), 0 2px 6px -2px rgba(20, 23, 26, 0.08);
+
+  --header-bg: rgba(255, 255, 255, 0.92);
+  --header-border: #e3e6e9;
+
+  --shadow-xs: 0 1px 2px rgba(20, 23, 26, 0.06);
+  --shadow-sm: 0 2px 6px rgba(20, 23, 26, 0.08);
+  --shadow-md: 0 10px 24px -10px rgba(20, 23, 26, 0.16);
+  --shadow-lg: 0 20px 40px -16px rgba(20, 23, 26, 0.2);
+
+  --scrim: rgba(20, 23, 26, 0.5);
+
+  color-scheme: light;
+}

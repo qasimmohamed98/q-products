@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# Unrelated leftover Flutter scaffold (QNOTE), not part of this Vite app
+web/

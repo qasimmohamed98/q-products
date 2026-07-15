@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+
+    <title>Q Products — منصة المنتجات الرقمية</title>
+    <meta name="description" content="منصة احترافية تعرض منتجات Q الرقمية عبر مختلف الأنظمة، بأداء عالٍ ودعم كامل للعمل بدون اتصال." />
+    <link rel="canonical" href="https://qasimmohamed98.github.io/q-products/" />
+
+    <meta property="og:title" content="Q Products" />
+    <meta property="og:description" content="منصة احترافية تعرض منتجات Q الرقمية عبر مختلف الأنظمة." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://qasimmohamed98.github.io/q-products/" />
+    <meta property="og:image" content="https://qasimmohamed98.github.io/q-products/icons/icon-512x512.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- PWA -->
+    <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="application-name" content="Q Products" />
+
+    <!-- iOS PWA support -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Q Products" />
+    <link rel="apple-touch-icon" href="%BASE_URL%icons/apple-touch-icon.png" />
+    <link rel="apple-touch-startup-image" href="%BASE_URL%splash/iphone-se-640x1136.png" media="(device-width: 320px) and (device-height: 568px)" />
+    <link rel="apple-touch-startup-image" href="%BASE_URL%splash/iphone-8-750x1334.png" media="(device-width: 375px) and (device-height: 667px)" />
+    <link rel="apple-touch-startup-image" href="%BASE_URL%splash/iphone-13-1170x2532.png" media="(device-width: 390px) and (device-height: 844px)" />
+    <link rel="apple-touch-startup-image" href="%BASE_URL%splash/iphone-14-pro-max-1284x2778.png" media="(device-width: 430px) and (device-height: 932px)" />
+    <link rel="apple-touch-startup-image" href="%BASE_URL%splash/ipad-1536x2048.png" media="(device-width: 768px) and (device-height: 1024px)" />
+
+    <link rel="icon" href="%BASE_URL%favicon.png" type="image/png" />
+    <link rel="preload" as="image" href="%BASE_URL%icons/icon-72x72.png" fetchpriority="high" />
+
+    <!-- Mono face for spec data: versions, sizes, platforms. Headlines use the system sans stack. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* Critical above-the-fold styles inlined to avoid a render-blocking flash before the CSS bundle loads. */
+      html,
+      body {
+        margin: 0;
+        background: #ffffff;
+        color: #14171a;
+      }
+      #app-loader {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+        opacity: 0.6;
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>
+      Q Products يحتاج إلى تفعيل JavaScript للعمل — Q Products requires JavaScript to run.
+    </noscript>
+
+    <div id="app-loader" aria-hidden="true">Q Products</div>
+    <div id="app"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

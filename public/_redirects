@@ -1,0 +1,4 @@
+# Netlify: every prerendered route already has a real dist/<path>/index.html file,
+# which Netlify serves directly. This is only a safety-net fallback for routes that
+# don't have a prerendered file yet (e.g. a product added without rebuilding).
+/*  /index.html  200

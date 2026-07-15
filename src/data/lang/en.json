@@ -1,0 +1,169 @@
+{
+  "meta": { "dir": "ltr", "name": "English" },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About",
+    "support": "Support",
+    "faq": "FAQ",
+    "changelog": "Changelog",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "search_placeholder": "Search products, categories, keywords..."
+  },
+  "actions": {
+    "install_app": "Install App",
+    "view_details": "View Details",
+    "download": "Download",
+    "visit_website": "Visit Website",
+    "get_on_play": "Get it on Google Play",
+    "view_on_github": "View on GitHub",
+    "documentation": "Documentation",
+    "share": "Share",
+    "copy_link": "Copy Link",
+    "clear": "Clear",
+    "apply_filters": "Apply Filters",
+    "reset": "Reset",
+    "back_home": "Back to Home",
+    "close": "Close",
+    "skip_to_content": "Skip to main content"
+  },
+  "filters": {
+    "title": "Filters",
+    "category": "Category",
+    "status": "Status",
+    "platform": "Platform",
+    "tags": "Tags",
+    "featured_only": "Featured only",
+    "sort_by": "Sort by",
+    "sort_featured": "Most Featured",
+    "sort_newest": "Newest",
+    "sort_alpha": "Alphabetical",
+    "all": "All"
+  },
+  "status": {
+    "active": "Active",
+    "beta": "Beta",
+    "archived": "Archived",
+    "coming-soon": "Coming Soon"
+  },
+  "platforms": {
+    "android": "Android",
+    "windows": "Windows",
+    "macos": "macOS",
+    "linux": "Linux",
+    "ios": "iOS",
+    "web": "Web"
+  },
+  "categories": {
+    "productivity": "Productivity",
+    "utilities": "Utilities",
+    "developer-tools": "Developer Tools",
+    "media": "Media",
+    "games": "Games"
+  },
+  "home": {
+    "eyebrow": "The index — {count} products",
+    "hero_title": "Digital products crafted by Q",
+    "hero_subtitle": "Explore Q's fast and secure apps and tools, installable as real apps on any device.",
+    "featured_title": "Featured Products",
+    "browse_categories_title": "Browse by Category",
+    "view_all_products": "View all products",
+    "all_products_title": "All Products",
+    "no_results": "No results match your search."
+  },
+  "products_page": {
+    "eyebrow": "The full index — {count} products",
+    "title": "All Products",
+    "subtitle": "Browse the full Q catalog, or use search and filters to narrow it down."
+  },
+  "category_page": {
+    "eyebrow": "Category",
+    "subtitle": "{count} products in this category.",
+    "empty": "No products in this category yet.",
+    "view_all": "View all categories"
+  },
+  "about_page": {
+    "title": "About Q Products",
+    "eyebrow": "Who we are"
+  },
+  "contact_page": {
+    "title": "Contact Us",
+    "eyebrow": "Support",
+    "email_label": "Email",
+    "response_time_label": "Response time"
+  },
+  "support_page": {
+    "title": "Support",
+    "eyebrow": "Help Center",
+    "lead": "Need help with Q Notes? Start here.",
+    "faq_cta_title": "FAQ",
+    "faq_cta_body": "Quick answers to the most common questions about Q Notes.",
+    "faq_cta_link": "View FAQ",
+    "contact_cta_title": "Contact us",
+    "contact_cta_body": "Didn't find what you're looking for? Reach us directly.",
+    "contact_cta_link": "Contact us"
+  },
+  "faq_page": {
+    "title": "FAQ",
+    "eyebrow": "Help Center",
+    "general_title": "General questions",
+    "product_faqs_title": "Questions by product",
+    "contact_cta": "Didn't find your answer? Contact us"
+  },
+  "changelog_page": {
+    "title": "Changelog",
+    "eyebrow": "All products",
+    "subtitle": "The latest releases across every Q product, newest first."
+  },
+  "legal_page": {
+    "draft_notice": "Draft"
+  },
+  "breadcrumb": {
+    "label": "Breadcrumb"
+  },
+  "product": {
+    "features_title": "Features",
+    "gallery_title": "Gallery",
+    "screenshots_title": "Screenshots",
+    "downloads_title": "Downloads",
+    "versions_title": "Version History",
+    "requirements_title": "System Requirements",
+    "faqs_title": "FAQs",
+    "related_title": "Related Products",
+    "updated_on": "Updated on",
+    "released_on": "Released on"
+  },
+  "pwa": {
+    "install_title": "Install Q Products",
+    "install_body": "Add the app to your device for a faster, offline-ready experience.",
+    "install_cta": "Install",
+    "install_dismiss": "Later",
+    "offline_notice": "You are offline — some cached content is still available.",
+    "ios_install_body": "To install: tap the Share button ⬆️ in the browser toolbar, then choose \"Add to Home Screen\"."
+  },
+  "language": {
+    "ar": "العربية",
+    "en": "English"
+  },
+  "notifications": {
+    "link_copied": "Link copied",
+    "language_changed": "Language updated",
+    "offline": "You are offline",
+    "back_online": "Back online"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "made_with": "Crafted with care by Q Products",
+    "products_col": "Products",
+    "company_col": "Company",
+    "support_col": "Support",
+    "follow_us": "Follow us",
+    "all_products": "All Products"
+  },
+  "not_found": {
+    "title": "Page not found",
+    "body": "The link you're looking for doesn't exist or was moved."
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "meta": { "dir": "rtl", "name": "العربية" },
+  "nav": {
+    "home": "الرئيسية",
+    "products": "المنتجات",
+    "about": "حول",
+    "support": "الدعم",
+    "faq": "الأسئلة الشائعة",
+    "changelog": "سجل التحديثات",
+    "contact": "تواصل",
+    "privacy": "سياسة الخصوصية",
+    "terms": "شروط الاستخدام",
+    "search_placeholder": "ابحث عن منتج، تصنيف، أو كلمة مفتاحية..."
+  },
+  "actions": {
+    "install_app": "تثبيت التطبيق",
+    "view_details": "عرض التفاصيل",
+    "download": "تحميل",
+    "visit_website": "زيارة الموقع",
+    "get_on_play": "متوفر على Google Play",
+    "view_on_github": "عرض على GitHub",
+    "documentation": "التوثيق",
+    "share": "مشاركة",
+    "copy_link": "نسخ الرابط",
+    "clear": "مسح",
+    "apply_filters": "تطبيق الفلاتر",
+    "reset": "إعادة تعيين",
+    "back_home": "العودة للرئيسية",
+    "close": "إغلاق",
+    "skip_to_content": "تخطي إلى المحتوى الرئيسي"
+  },
+  "filters": {
+    "title": "الفلاتر",
+    "category": "التصنيف",
+    "status": "الحالة",
+    "platform": "النظام",
+    "tags": "الكلمات المفتاحية",
+    "featured_only": "المميزة فقط",
+    "sort_by": "ترتيب حسب",
+    "sort_featured": "الأكثر تميزاً",
+    "sort_newest": "الأحدث",
+    "sort_alpha": "أبجدياً",
+    "all": "الكل"
+  },
+  "status": {
+    "active": "متاح",
+    "beta": "تجريبي",
+    "archived": "مؤرشف",
+    "coming-soon": "قريباً"
+  },
+  "platforms": {
+    "android": "أندرويد",
+    "windows": "ويندوز",
+    "macos": "ماك",
+    "linux": "لينكس",
+    "ios": "آيفون",
+    "web": "متصفح"
+  },
+  "categories": {
+    "productivity": "إنتاجية",
+    "utilities": "أدوات",
+    "developer-tools": "أدوات المطورين",
+    "media": "وسائط",
+    "games": "ألعاب"
+  },
+  "home": {
+    "eyebrow": "الفهرس — {count} منتجات",
+    "hero_title": "منتجات رقمية تصنعها Q بعناية",
+    "hero_subtitle": "استكشف مجموعة أدوات وتطبيقات Q السريعة والآمنة، وثبّتها كتطبيقات حقيقية على أي جهاز.",
+    "featured_title": "منتجات مميزة",
+    "browse_categories_title": "تصفّح حسب التصنيف",
+    "view_all_products": "عرض كل المنتجات",
+    "all_products_title": "كل المنتجات",
+    "no_results": "لا توجد نتائج مطابقة لبحثك."
+  },
+  "products_page": {
+    "eyebrow": "الفهرس الكامل — {count} منتجات",
+    "title": "كل المنتجات",
+    "subtitle": "تصفّح الفهرس الكامل لأدوات وتطبيقات Q، أو استخدم البحث والفلاتر لتضييق النتائج."
+  },
+  "category_page": {
+    "eyebrow": "تصنيف",
+    "subtitle": "{count} منتج في هذا التصنيف.",
+    "empty": "لا توجد منتجات في هذا التصنيف حالياً.",
+    "view_all": "عرض كل التصنيفات"
+  },
+  "about_page": {
+    "title": "حول Q Products",
+    "eyebrow": "من نحن"
+  },
+  "contact_page": {
+    "title": "تواصل معنا",
+    "eyebrow": "الدعم",
+    "email_label": "البريد الإلكتروني",
+    "response_time_label": "زمن الرد"
+  },
+  "support_page": {
+    "title": "الدعم",
+    "eyebrow": "مركز المساعدة",
+    "lead": "تحتاج مساعدة في Q Notes؟ ابدأ من هنا.",
+    "faq_cta_title": "الأسئلة الشائعة",
+    "faq_cta_body": "إجابات سريعة عن أكثر الأسئلة شيوعاً حول Q Notes.",
+    "faq_cta_link": "عرض الأسئلة الشائعة",
+    "contact_cta_title": "تواصل معنا",
+    "contact_cta_body": "لم تجد ما تبحث عنه؟ راسلنا مباشرة.",
+    "contact_cta_link": "تواصل معنا"
+  },
+  "faq_page": {
+    "title": "الأسئلة الشائعة",
+    "eyebrow": "مركز المساعدة",
+    "general_title": "أسئلة عامة",
+    "product_faqs_title": "أسئلة حسب المنتج",
+    "contact_cta": "لم تجد إجابتك؟ تواصل معنا"
+  },
+  "changelog_page": {
+    "title": "سجل التحديثات",
+    "eyebrow": "كل المنتجات",
+    "subtitle": "آخر الإصدارات عبر كل منتجات Q، الأحدث أولاً."
+  },
+  "legal_page": {
+    "draft_notice": "مسودة"
+  },
+  "breadcrumb": {
+    "label": "مسار التنقل"
+  },
+  "product": {
+    "features_title": "المزايا",
+    "gallery_title": "معرض الصور",
+    "screenshots_title": "لقطات الشاشة",
+    "downloads_title": "التحميلات",
+    "versions_title": "سجل الإصدارات",
+    "requirements_title": "متطلبات النظام",
+    "faqs_title": "الأسئلة الشائعة",
+    "related_title": "منتجات ذات صلة",
+    "updated_on": "آخر تحديث",
+    "released_on": "تاريخ الإصدار"
+  },
+  "pwa": {
+    "install_title": "ثبّت Q Products",
+    "install_body": "أضف التطبيق إلى جهازك لتجربة أسرع وعمل بدون اتصال.",
+    "install_cta": "تثبيت",
+    "install_dismiss": "لاحقاً",
+    "offline_notice": "أنت الآن في وضع عدم الاتصال — بعض المحتوى المخزن مؤقتاً متاح.",
+    "ios_install_body": "لتثبيت التطبيق: اضغط على زر المشاركة ⬆️ في شريط المتصفح، ثم اختر \"إضافة إلى الشاشة الرئيسية\"."
+  },
+  "language": {
+    "ar": "العربية",
+    "en": "English"
+  },
+  "notifications": {
+    "link_copied": "تم نسخ الرابط",
+    "language_changed": "تم تغيير اللغة",
+    "offline": "لا يوجد اتصال بالإنترنت",
+    "back_online": "عاد الاتصال بالإنترنت"
+  },
+  "footer": {
+    "rights": "جميع الحقوق محفوظة",
+    "made_with": "صُنع بعناية بواسطة Q Products",
+    "products_col": "المنتجات",
+    "company_col": "الشركة",
+    "support_col": "الدعم",
+    "follow_us": "تابعنا",
+    "all_products": "كل المنتجات"
+  },
+  "not_found": {
+    "title": "الصفحة غير موجودة",
+    "body": "الرابط الذي تبحث عنه غير موجود أو تم نقله."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "q-products",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Q Products — منصة عرض منتجات رقمية احترافية (PWA)",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/generate-sitemap.js && vite build && node scripts/prerender.js",
+    "preview": "vite preview",
+    "generate:icons": "node scripts/generate-icons.js",
+    "generate:media": "node scripts/generate-product-media.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.61.1",
+    "vite": "^5.4.10"
+  }
+}

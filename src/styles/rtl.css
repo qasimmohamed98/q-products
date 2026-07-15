@@ -1,0 +1,8 @@
+/*
+  Layout uses CSS logical properties (margin-inline, inset-inline, border-inline-start, …)
+  throughout base.css, so most of the UI mirrors automatically once <html dir="rtl"> is set.
+  This file only covers the handful of visual assets that need an explicit flip.
+*/
+[dir='rtl'] .install-banner__actions .btn--primary {
+  order: -1;
+}

@@ -1,0 +1,63 @@
+[
+  {
+    "id": "q-notes",
+    "slug": "q-notes",
+    "name": { "ar": "Q Notes", "en": "Q Notes" },
+    "tagline": {
+      "ar": "دفتر ملاحظات سريع وآمن لكل أجهزتك",
+      "en": "A fast, secure notebook for all your devices"
+    },
+    "description": {
+      "ar": "Q Notes تطبيق ملاحظات بسيط وسريع يعمل بدون اتصال بالإنترنت، مع مزامنة اختيارية وتشفير كامل للبيانات.",
+      "en": "Q Notes is a simple, fast note-taking app that works fully offline, with optional sync and end-to-end encryption."
+    },
+    "category": "productivity",
+    "tags": ["notes", "offline", "encryption", "sync"],
+    "platforms": ["android", "windows", "macos", "linux", "ios", "web"],
+    "status": "active",
+    "featured": true,
+    "releaseDate": "2024-02-10",
+    "updatedDate": "2026-05-18",
+    "icon": "📝",
+    "color": "#2563eb",
+    "gallery": [
+      { "type": "image", "src": "/products/q-notes/hero.svg", "alt": { "ar": "واجهة Q Notes الرئيسية", "en": "Q Notes main interface" } },
+      { "type": "image", "src": "/products/q-notes/dark.svg", "alt": { "ar": "الوضع الداكن", "en": "Dark mode" } }
+    ],
+    "screenshots": [
+      { "src": "/products/q-notes/shot1.svg", "alt": { "ar": "قائمة الملاحظات", "en": "Notes list" } },
+      { "src": "/products/q-notes/shot2.svg", "alt": { "ar": "محرر الملاحظات", "en": "Note editor" } }
+    ],
+    "features": [
+      { "ar": "عمل كامل بدون اتصال", "en": "Fully offline capable" },
+      { "ar": "تشفير من طرف إلى طرف", "en": "End-to-end encryption" },
+      { "ar": "مزامنة اختيارية بين الأجهزة", "en": "Optional cross-device sync" },
+      { "ar": "بحث فوري داخل الملاحظات", "en": "Instant in-note search" }
+    ],
+    "versions": [
+      { "version": "2.3.0", "date": "2026-05-18", "notes": { "ar": "تحسينات أداء وإصلاح أخطاء في المزامنة.", "en": "Performance improvements and sync bug fixes." } },
+      { "version": "2.2.0", "date": "2025-11-02", "notes": { "ar": "دعم الوضع الداكن التلقائي.", "en": "Added automatic dark mode support." } },
+      { "version": "2.0.0", "date": "2024-02-10", "notes": { "ar": "الإصدار الأول العام.", "en": "Initial public release." } }
+    ],
+    "systemRequirements": {
+      "ar": "أي متصفح حديث، أو Android 8+، أو Windows 10+، أو macOS 12+.",
+      "en": "Any modern browser, or Android 8+, Windows 10+, macOS 12+."
+    },
+    "faqs": [
+      { "q": { "ar": "هل يعمل بدون إنترنت؟", "en": "Does it work offline?" }, "a": { "ar": "نعم، كل الوظائف الأساسية تعمل بدون اتصال.", "en": "Yes, all core features work fully offline." } },
+      { "q": { "ar": "هل بياناتي مشفرة؟", "en": "Is my data encrypted?" }, "a": { "ar": "نعم، تشفير من طرف إلى طرف لكل الملاحظات.", "en": "Yes, all notes are end-to-end encrypted." } }
+    ],
+    "links": {
+      "website": "https://q-products.example.com/q-notes",
+      "playStore": "https://play.google.com/store/apps/details?id=com.q.notes",
+      "github": "https://github.com/q-products/q-notes",
+      "docs": "https://docs.q-products.example.com/q-notes"
+    },
+    "downloads": [
+      { "platform": "android", "label": "Android APK", "url": "#", "size": "12 MB" },
+      { "platform": "windows", "label": "Windows Installer", "url": "#", "size": "34 MB" },
+      { "platform": "macos", "label": "macOS DMG", "url": "#", "size": "31 MB" },
+      { "platform": "linux", "label": "Linux AppImage", "url": "#", "size": "29 MB" }
+    ]
+  }
+]

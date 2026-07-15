@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://q-products.example.com/sitemap.xml
